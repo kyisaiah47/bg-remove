@@ -3,11 +3,11 @@
   "version": "0.1.3",
   "description": "Local still-image background removal with preserved alpha and foreground edge decontamination.",
   "author": {
-    "name": "Compound Labs",
+    "name": "Isaiah Kim",
     "url": "https://github.com/kyisaiah47"
   },
   "homepage": "https://github.com/kyisaiah47/bg-remove",
-  "license": "LicenseRef-Compound-Labs",
+  "license": "LicenseRef-Isaiah-Kim",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
@@ -16,7 +16,7 @@
         "displayName": "Background Removal",
         "shortDescription": "Clean cutouts without halos",
         "longDescription": "Local still-image background removal with preserved alpha and foreground edge decontamination. Supports Codex and Claude Code. See the repository for setup requirements, tested behavior, and limitations.",
-        "developerName": "Compound Labs",
+        "developerName": "Isaiah Kim",
         "category": "Creativity",
         "websiteURL": "https://github.com/kyisaiah47/bg-remove",
         "supportURL": "https://github.com/kyisaiah47/bg-remove/issues",

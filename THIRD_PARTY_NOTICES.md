@@ -1,6 +1,6 @@
 # Third-party notices
 
-The original workflow, CLI, and packaging in this repository are Copyright 2026 Compound Labs, under the repository's limited usage permission. This does not change any dependency's license.
+The original workflow, CLI, and packaging in this repository are Copyright 2026 Isaiah Kim, under the repository's limited usage permission. This does not change any dependency's license.
 
 Model code and weights are downloaded separately, not redistributed here:
 

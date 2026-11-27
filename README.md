@@ -10,7 +10,7 @@ A single shared skill lives in [`skills/bg-remove`](skills/bg-remove). Both plat
 
 ```text
 /plugin marketplace add kyisaiah47/bg-remove
-/plugin install bg-remove@compound-bg-remove
+/plugin install bg-remove@bg-remove
 ```
 
 Invoke `/bg-remove:bg-remove` or ask to remove a still image's background. Plugin installation does not install Python dependencies or model weights.
@@ -58,7 +58,7 @@ Existing transparent inputs keep their current RGBA pixels by default. `--remask
 - Python 3.12; pinned direct dependencies in `skills/bg-remove/scripts/requirements.txt`.
 - First segmentation downloads a substantial model checkpoint and pinned Python model code from Hugging Face. It executes that model code through `trust_remote_code=True`; inspect the cited revision if your environment requires code review. No model code or weights are bundled.
 - `--device auto` chooses Apple MPS when available, otherwise CPU. `--device cpu` is an explicit fallback. CUDA is not exposed.
-- `--offline` uses an existing cache. Respect `HF_HOME`, or cache under `$XDG_CACHE_HOME/compound-bg-remove-public/hf` (default `~/.cache/compound-bg-remove-public/hf`).
+- `--offline` uses an existing cache. Respect `HF_HOME`, or cache under `$XDG_CACHE_HOME/bg-remove-public/hf` (default `~/.cache/bg-remove-public/hf`).
 - Still images only. Glass, hair, tiny structures, and cast shadows can need manual work. Removing a cast shadow is not proof that the foreground color is correct.
 - EXIF orientation is applied. Color profiles and ancillary metadata are not preserved. Very large inputs consume substantial memory, particularly during foreground estimation.
 - Shell-free `--help` and argument validation work without model dependencies. Runtime tests cover macOS arm64/Python 3.12; other platforms are unverified.
@@ -75,7 +75,7 @@ The tests create temporary synthetic fixtures, verify alpha/edge behavior and ou
 
 ## Distribution and licensing
 
-Copyright 2026 Compound Labs. All rights reserved. The repository is publicly distributed under the limited usage permission in [`LICENSE`](LICENSE). Third-party dependencies and the downloaded model keep their own licenses. See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+Copyright 2026 Isaiah Kim. All rights reserved. The repository is publicly distributed under the limited usage permission in [`LICENSE`](LICENSE). Third-party dependencies and the downloaded model keep their own licenses. See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
 Packaging references: [Claude Code plugins](https://code.claude.com/docs/en/plugins-reference), [OpenAI portable plugin packaging](https://developers.openai.com/plugins/build/plugins).
 

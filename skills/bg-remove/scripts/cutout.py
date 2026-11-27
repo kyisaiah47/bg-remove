@@ -170,7 +170,7 @@ def main(argv=None):
             p.error("input and output must differ")
         if dst.exists() and not (args.resume or args.overwrite):
             p.error(f"output already exists; choose --overwrite or batch --resume: {dst}")
-    cache = Path(os.environ.get("XDG_CACHE_HOME", Path.home() / ".cache")) / "compound-bg-remove-public" / "hf"
+    cache = Path(os.environ.get("XDG_CACHE_HOME", Path.home() / ".cache")) / "bg-remove-public" / "hf"
     os.environ.setdefault("HF_HOME", str(cache))
     config = {"version": VERSION, "model": MODEL, "revision": REVISION, "device": args.device, "remask": args.remask}
     state_path = args.out / ".bg-remove-state.json" if args.out else None
